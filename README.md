@@ -34,11 +34,15 @@ The app includes an English example box, **“Example: Tang China, c. 660.”** 
 
 If you already have your own boxes, the example is not added automatically. You can add it from the screen that opens when you tap the box name.
 
+![Example board: Tang China, c. 660](docs/images/tang-660.en.svg)
+
+The example box is also bundled in this repository as [examples/tang-660.en.json](examples/tang-660.en.json). A Japanese version of the same board is included in the app and bundled as [examples/tang-660.ja.json](examples/tang-660.ja.json).
+
 ## Current status
 
 To be honest about where things stand:
 
-- The current implementation lives as a Muse space. This repository is being prepared as the place to publish and distribute it.
+- The current implementation lives as a Muse space. This repository is being prepared as the place to publish and distribute it. The English and Japanese example boards, reference images, and bundled sample JSON are included here; the standalone app code is not included yet.
 - Simultaneous editing has been verified with a simulated editor for merging and live updates. **It has not yet been confirmed with a real second person** — invitations, permissions, and updates across separate devices remain untested.
 - The standalone HTML export is a viewing version. **There is no sync server for multi-person editing in the standalone version yet.** Sync currently rides on the shared-space mechanism.
 - The temporary “test partner” has been removed. Sharing is now only switched on or off with an explicit button, so a personal box does not quietly become shared.

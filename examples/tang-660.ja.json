@@ -1,0 +1,615 @@
+{
+  "id": "example-tang-660-ja",
+  "name": "見本：唐、660年ごろ",
+  "notes": [
+    {
+      "id": "ja-tang-start",
+      "kind": "long",
+      "color": "yellow",
+      "text": "まずはここから\n付箋はドラッグで動く。赤いピン（青い自由ピンでも）を引っ張ると毛糸が伸びる。ダブルタップで編集。\n空いた壁をドラッグで移動、ピンチ／スクロールで拡大縮小。上の壁名スライドで壁切替、ボックス名タップでボックス切替。"
+    },
+    {
+      "id": "ja-tang-minute",
+      "kind": "long",
+      "color": "blue",
+      "text": "唐を1分で\n618年、隋の崩壊後に成立。長安を都に、官僚制・戸籍と土地の登録・科挙の拡大・辺境の駐屯軍で統治した。\n都にはユーラシア各地から商人・僧・兵・使節が集まった。高宗の660年ごろ、唐の力と主張は最も西へ届いた。"
+    },
+    {
+      "id": "ja-tang-read-map",
+      "kind": "long",
+      "color": "orange",
+      "text": "この地図の読み方\n橙が唐の中核。薄い色は都護府や羈縻州で、同じ色の「省」ではない。\nタリム盆地の安西には官吏と駐屯軍がいた。さらに西では現地の王やトルコ系可汗を通じ、称号・朝貢・一時的な宗主権で関わった。662年には西の多くで反乱が起き、パミール以西への直接の影響は短かった。境界は現代の復元で、測量された線ではない。"
+    },
+    {
+      "id": "ja-tang-credit",
+      "kind": "long",
+      "color": "white",
+      "text": "地図クレジット — CC0\n“Map of the Tang Empire and its Protectorates circa 660 CE” via Wikimedia Commons。基図クレジットは naturalearthdata.com。\nCC0 1.0（パブリックドメイン）。表示義務はないが、ここに残す。\nhttps://commons.wikimedia.org/wiki/File:Map_of_the_Tang_Empire_and_its_Protectorates_circa_660_CE.png"
+    },
+    {
+      "id": "ja-tang-changan",
+      "kind": "short",
+      "color": "pink",
+      "text": "長安\n現在の西安近く。宮廷・市場・使節・僧・商人が集まる都。"
+    },
+    {
+      "id": "ja-tang-dunhuang",
+      "kind": "short",
+      "color": "green",
+      "text": "敦煌\n河西回廊の玄関口。道はタクラマカンの南北へ分かれる。"
+    },
+    {
+      "id": "ja-tang-kucha",
+      "kind": "short",
+      "color": "blue",
+      "text": "クチャと安西都護府\nタリム盆地のオアシス路を守る駐屯地の本部。"
+    },
+    {
+      "id": "ja-tang-sogdiana",
+      "kind": "short",
+      "color": "orange",
+      "text": "ソグディアナ\nサマルカンドとブハラ。豊かだが統治は現地のまま。"
+    },
+    {
+      "id": "ja-tang-far-west",
+      "kind": "short",
+      "color": "pink",
+      "text": "最西端の主張\nヘラートとカブールは紙の上の到達で、唐の直接統治ではない。"
+    },
+    {
+      "id": "ja-tang-andong",
+      "kind": "short",
+      "color": "green",
+      "text": "安東の辺境\n朝鮮は急変した。660年に百済、668年に高句麗が滅んだ。"
+    },
+    {
+      "id": "ja-tang-annan",
+      "kind": "short",
+      "color": "yellow",
+      "text": "安南\n紅河デルタの南方の都護府。長安からは遠い。"
+    },
+    {
+      "id": "ja-try-turn",
+      "kind": "long",
+      "color": "pink",
+      "text": "あなたの番\nこの壁は触って試す用。何も大事じゃないので、動かす・壁名を変える・付箋を足す・見本ボックスごと消す、どれでもどうぞ。\n下のツールバーで移動／毛糸／ピン／囲みを切り替える。枠アイコンで壁全体が画面に収まる。"
+    },
+    {
+      "id": "ja-try-bank",
+      "kind": "long",
+      "color": "blue",
+      "text": "バンクに原本がある\n付箋はみんな壁の下（広い画面では右）のバンクに住んでいる。壁へドラッグで貼り、壁の付箋をバンクへ戻すと剥がせる。\n「そのまま」は同じ付箋なので編集が全部に反映。「複製」は分かれて育つ。バンクで待ってる付箋で試してみて。"
+    },
+    {
+      "id": "ja-try-same-note",
+      "kind": "short",
+      "color": "yellow",
+      "text": "同じ付箋、二つの壁\nここの青い唐の付箋は、地図の壁と同じ原本。"
+    },
+    {
+      "id": "ja-try-drag-me",
+      "kind": "short",
+      "color": "green",
+      "text": "ドラッグして\n破線の囲みの中にいるよ。"
+    },
+    {
+      "id": "ja-try-group-us",
+      "kind": "short",
+      "color": "orange",
+      "text": "まとめて動かして\n囲みのラベルをドラッグすると一緒に動く。"
+    },
+    {
+      "id": "ja-try-connect-us",
+      "kind": "short",
+      "color": "pink",
+      "text": "つないで\n赤いピンを青いピンまで引っ張って。"
+    },
+    {
+      "id": "ja-try-backdrop",
+      "kind": "long",
+      "color": "white",
+      "text": "大きな絵は下に敷く\n画像ボタンから大きな下地を選ぶと、地図・間取り・参考画像を壁全体の下に敷ける。1枚目の壁の唐の地図みたいに。\nその上にピン・付箋・毛糸・囲みが乗る。左上の取っ手で移動、角の丸い取っ手で大きさ変更。"
+    },
+    {
+      "id": "ja-loose-thought",
+      "kind": "short",
+      "color": "yellow",
+      "text": "浮かんだ考え\n壁へドラッグして貼って。"
+    },
+    {
+      "id": "ja-loose-question",
+      "kind": "long",
+      "color": "blue",
+      "text": "調べたい疑問\n最初にピンするのは何？ 場所、人、日付、それとも矛盾？\nこういう長メモは壁では1行目だけに畳まれる。丸いボタンで開閉できる。"
+    },
+    {
+      "id": "ja-loose-photo",
+      "kind": "short",
+      "color": "white",
+      "text": "写真はここへ\n画像ボタンで追加して、切り抜いて貼る。"
+    }
+  ],
+  "walls": [
+    {
+      "id": "ja-tang-map-wall",
+      "name": "唐の地図 — まずはここ",
+      "memo": "見本ボード：660年ごろの唐。薄い色の西方の都護府には、短期間・名目だけの宗主権も含まれる。地図：「Map of the Tang Empire and its Protectorates circa 660 CE」Wikimedia Commons、基図クレジットは naturalearthdata.com、CC0 1.0。",
+      "backdrop": {
+        "builtinImage": "tang-660",
+        "x": 0,
+        "y": 220,
+        "w": 1050,
+        "h": 644,
+        "opacity": 1
+      },
+      "placements": [
+        {
+          "id": "ja-p-start",
+          "noteId": "ja-tang-start",
+          "x": 1090,
+          "y": 0,
+          "rot": -0.6,
+          "z": 20,
+          "folded": false
+        },
+        {
+          "id": "ja-p-minute",
+          "noteId": "ja-tang-minute",
+          "x": 1090,
+          "y": 258,
+          "rot": 0.5,
+          "z": 21,
+          "folded": false
+        },
+        {
+          "id": "ja-p-read-map",
+          "noteId": "ja-tang-read-map",
+          "x": 1090,
+          "y": 496,
+          "rot": -0.4,
+          "z": 22,
+          "folded": false
+        },
+        {
+          "id": "ja-p-credit",
+          "noteId": "ja-tang-credit",
+          "x": 1090,
+          "y": 814,
+          "rot": 0.4,
+          "z": 23,
+          "folded": false
+        },
+        {
+          "id": "ja-p-sogdiana",
+          "noteId": "ja-tang-sogdiana",
+          "x": 170,
+          "y": 25,
+          "rot": 1.1,
+          "z": 13,
+          "folded": false
+        },
+        {
+          "id": "ja-p-kucha",
+          "noteId": "ja-tang-kucha",
+          "x": 420,
+          "y": 25,
+          "rot": -0.8,
+          "z": 12,
+          "folded": false
+        },
+        {
+          "id": "ja-p-dunhuang",
+          "noteId": "ja-tang-dunhuang",
+          "x": 610,
+          "y": 25,
+          "rot": 1,
+          "z": 11,
+          "folded": false
+        },
+        {
+          "id": "ja-p-changan",
+          "noteId": "ja-tang-changan",
+          "x": 780,
+          "y": 25,
+          "rot": -1.2,
+          "z": 10,
+          "folded": false
+        },
+        {
+          "id": "ja-p-andong",
+          "noteId": "ja-tang-andong",
+          "x": 915,
+          "y": 25,
+          "rot": 0.8,
+          "z": 15,
+          "folded": false
+        },
+        {
+          "id": "ja-p-far-west",
+          "noteId": "ja-tang-far-west",
+          "x": 45,
+          "y": 895,
+          "rot": -1,
+          "z": 14,
+          "folded": false
+        },
+        {
+          "id": "ja-p-annan",
+          "noteId": "ja-tang-annan",
+          "x": 770,
+          "y": 895,
+          "rot": -0.7,
+          "z": 16,
+          "folded": false
+        }
+      ],
+      "pins": [
+        {
+          "id": "ja-pin-changan",
+          "x": 848,
+          "y": 545
+        },
+        {
+          "id": "ja-pin-dunhuang",
+          "x": 667,
+          "y": 513
+        },
+        {
+          "id": "ja-pin-kucha",
+          "x": 530,
+          "y": 481
+        },
+        {
+          "id": "ja-pin-kashgar",
+          "x": 452,
+          "y": 513
+        },
+        {
+          "id": "ja-pin-samarkand",
+          "x": 284,
+          "y": 500
+        },
+        {
+          "id": "ja-pin-bukhara",
+          "x": 247,
+          "y": 500
+        },
+        {
+          "id": "ja-pin-kabul",
+          "x": 289,
+          "y": 558
+        },
+        {
+          "id": "ja-pin-herat",
+          "x": 168,
+          "y": 542
+        },
+        {
+          "id": "ja-pin-andong",
+          "x": 971,
+          "y": 497
+        },
+        {
+          "id": "ja-pin-annan",
+          "x": 830,
+          "y": 697
+        }
+      ],
+      "yarns": [
+        {
+          "id": "ja-y-changan",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-changan"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-changan"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-dunhuang",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-dunhuang"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-dunhuang"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-kucha",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-kucha"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-kucha"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-kashgar",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-kucha"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-kashgar"
+          },
+          "arrow": "none",
+          "tags": [
+            {
+              "id": "ja-tag-four-garrisons",
+              "text": "四鎮（しちん）",
+              "body": "クチャ・カシュガル・ホータン・カラシャールがこの時期タリムの道を守った。組み合わせは時代で変わる。",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "ja-y-samarkand",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-sogdiana"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-samarkand"
+          },
+          "arrow": "none",
+          "tags": [
+            {
+              "id": "ja-tag-local-rulers",
+              "text": "現地の統治者はそのまま",
+              "body": "",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "ja-y-bukhara",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-sogdiana"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-bukhara"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-kabul",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-far-west"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-kabul"
+          },
+          "arrow": "none",
+          "tags": [
+            {
+              "id": "ja-tag-claim-control",
+              "text": "主張 ≠ 統治",
+              "body": "この遠西の唐の称号や都護府は、現地の統治者と657年以降の短い取り決めに支えられていた。色は長安からの統治ではなく、主張された宗主権として読む。",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "ja-y-herat",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-far-west"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-herat"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-andong",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-andong"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-andong"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-annan",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-annan"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-annan"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "ja-y-route-west",
+          "from": {
+            "type": "pin",
+            "id": "ja-pin-changan"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-dunhuang"
+          },
+          "arrow": "forward",
+          "tags": [
+            {
+              "id": "ja-tag-westbound",
+              "text": "西行きの道",
+              "body": "",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "ja-y-route-tarim",
+          "from": {
+            "type": "pin",
+            "id": "ja-pin-dunhuang"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-kucha"
+          },
+          "arrow": "forward",
+          "tags": []
+        }
+      ],
+      "enclosures": [
+        {
+          "id": "ja-enc-explanations",
+          "x": 1072,
+          "y": -18,
+          "w": 244,
+          "h": 1146,
+          "label": "解説 — ドラッグして"
+        }
+      ]
+    },
+    {
+      "id": "ja-tang-practice-wall",
+      "name": "触って試す",
+      "memo": "練習用の壁：囲みをドラッグ、ピンから毛糸を引っ張る、バンクの付箋を貼る。",
+      "backdrop": null,
+      "placements": [
+        {
+          "id": "ja-p-try-turn",
+          "noteId": "ja-try-turn",
+          "x": 40,
+          "y": 40,
+          "rot": -0.8,
+          "z": 10,
+          "folded": false
+        },
+        {
+          "id": "ja-p-try-bank",
+          "noteId": "ja-try-bank",
+          "x": 300,
+          "y": 40,
+          "rot": 0.7,
+          "z": 11,
+          "folded": false
+        },
+        {
+          "id": "ja-p-try-minute",
+          "noteId": "ja-tang-minute",
+          "x": 560,
+          "y": 40,
+          "rot": -0.5,
+          "z": 12,
+          "folded": true
+        },
+        {
+          "id": "ja-p-try-same",
+          "noteId": "ja-try-same-note",
+          "x": 720,
+          "y": 40,
+          "rot": 1,
+          "z": 13,
+          "folded": false
+        },
+        {
+          "id": "ja-p-try-drag",
+          "noteId": "ja-try-drag-me",
+          "x": 70,
+          "y": 450,
+          "rot": -1.4,
+          "z": 14,
+          "folded": false
+        },
+        {
+          "id": "ja-p-try-group",
+          "noteId": "ja-try-group-us",
+          "x": 230,
+          "y": 450,
+          "rot": 1.2,
+          "z": 15,
+          "folded": false
+        },
+        {
+          "id": "ja-p-try-connect",
+          "noteId": "ja-try-connect-us",
+          "x": 70,
+          "y": 620,
+          "rot": 0.6,
+          "z": 16,
+          "folded": false
+        },
+        {
+          "id": "ja-p-try-backdrop",
+          "noteId": "ja-try-backdrop",
+          "x": 540,
+          "y": 330,
+          "rot": -0.6,
+          "z": 17,
+          "folded": false
+        }
+      ],
+      "pins": [
+        {
+          "id": "ja-pin-try",
+          "x": 330,
+          "y": 670
+        }
+      ],
+      "yarns": [
+        {
+          "id": "ja-y-try",
+          "from": {
+            "type": "placement",
+            "id": "ja-p-try-connect"
+          },
+          "to": {
+            "type": "pin",
+            "id": "ja-pin-try"
+          },
+          "arrow": "forward",
+          "tags": [
+            {
+              "id": "ja-tag-yarn-tag",
+              "text": "毛糸に札を下げられる",
+              "body": "毛糸自体をタップすると矢印を変えたり、札をもう一つ下げたりできる。",
+              "folded": true
+            }
+          ]
+        }
+      ],
+      "enclosures": [
+        {
+          "id": "ja-enc-practice",
+          "x": 40,
+          "y": 410,
+          "w": 430,
+          "h": 340,
+          "label": "このラベルをドラッグ"
+        }
+      ]
+    }
+  ]
+}

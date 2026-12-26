@@ -1,0 +1,615 @@
+{
+  "id": "example-tang-660-en",
+  "name": "Example: Tang China, c. 660",
+  "notes": [
+    {
+      "id": "tang-start",
+      "kind": "long",
+      "color": "yellow",
+      "text": "Start here — this board is alive\nDrag any note. Pull a red pin on a note (or a blue free pin) to stretch yarn to another note or pin. Double-tap a note to edit it.\nDrag empty wall to pan; pinch or scroll to zoom. Slide the wall names at the top to switch walls, and tap the box name to switch boxes."
+    },
+    {
+      "id": "tang-minute",
+      "kind": "long",
+      "color": "blue",
+      "text": "Tang China in one minute\nFounded in 618 after the Sui collapse, Tang ruled from Chang'an through a large bureaucracy, household and land registers, expanding examinations, and frontier garrisons.\nIts capital drew merchants, monks, soldiers, and envoys from across Eurasia. Under Emperor Gaozong, around 660, Tang power and Tang claims reached their farthest west."
+    },
+    {
+      "id": "tang-read-map",
+      "kind": "long",
+      "color": "orange",
+      "text": "How to read this map\nOrange is the Tang core. The paler lands are protectorates and commanderies of very different kinds — not provinces painted one colour.\nAnxi in the Tarim Basin had officials and garrisons. Farther west, Tang often worked through local kings and Turkic khans: titles, tribute, and temporary suzerainty. By 662 many western regions were in rebellion, and direct influence beyond the Pamirs was brief. The borders are modern reconstructions, not surveyed lines."
+    },
+    {
+      "id": "tang-credit",
+      "kind": "long",
+      "color": "white",
+      "text": "Map credit — CC0\n“Map of the Tang Empire and its Protectorates circa 660 CE”, via Wikimedia Commons. The Commons page credits the base map to naturalearthdata.com.\nLicence: CC0 1.0 public domain dedication; attribution is not required and is kept here anyway.\nhttps://commons.wikimedia.org/wiki/File:Map_of_the_Tang_Empire_and_its_Protectorates_circa_660_CE.png"
+    },
+    {
+      "id": "tang-changan",
+      "kind": "short",
+      "color": "pink",
+      "text": "Chang'an\nCapital near modern Xi'an: court, markets, envoys, monks, and merchants."
+    },
+    {
+      "id": "tang-dunhuang",
+      "kind": "short",
+      "color": "green",
+      "text": "Dunhuang\nGateway through the Hexi Corridor; routes split around the Taklamakan."
+    },
+    {
+      "id": "tang-kucha",
+      "kind": "short",
+      "color": "blue",
+      "text": "Kucha & Anxi\nA garrisoned protectorate HQ guarding Tarim Basin oasis routes."
+    },
+    {
+      "id": "tang-sogdiana",
+      "kind": "short",
+      "color": "orange",
+      "text": "Sogdiana\nSamarkand and Bukhara: rich merchant cities, still ruled locally."
+    },
+    {
+      "id": "tang-far-west",
+      "kind": "short",
+      "color": "pink",
+      "text": "Far-west claims\nHerat and Kabul mark reach on paper, not direct Tang government."
+    },
+    {
+      "id": "tang-andong",
+      "kind": "short",
+      "color": "green",
+      "text": "Andong frontier\nKorea changed fast: Baekje fell in 660, Goguryeo in 668."
+    },
+    {
+      "id": "tang-annan",
+      "kind": "short",
+      "color": "yellow",
+      "text": "Annan\nSouthern protectorate in the Red River delta, far from Chang'an."
+    },
+    {
+      "id": "try-turn",
+      "kind": "long",
+      "color": "pink",
+      "text": "Your turn\nThis wall is for poking at. Nothing here is precious: move things, rename the wall from the memo button, add a note, or delete the whole example box later.\nThe toolbar at the bottom switches between moving, yarn, pins, and enclosing. The frame icon fits the whole wall on screen."
+    },
+    {
+      "id": "try-bank",
+      "kind": "long",
+      "color": "blue",
+      "text": "The bank keeps the originals\nEvery note lives in the bank below the wall (on the right on a wide screen). Drag one onto the wall to stick it up; drag a stuck note back to the bank to take it down.\n“そのまま” sticks the same note, so edits show everywhere. “複製” makes a copy that then grows separately. Try the loose notes waiting in the bank."
+    },
+    {
+      "id": "try-same-note",
+      "kind": "short",
+      "color": "yellow",
+      "text": "Same note, two walls\nThe blue Tang note here is the same original as on the map wall."
+    },
+    {
+      "id": "try-drag-me",
+      "kind": "short",
+      "color": "green",
+      "text": "Drag me\nI am inside the dashed enclosure."
+    },
+    {
+      "id": "try-group-us",
+      "kind": "short",
+      "color": "orange",
+      "text": "Group us\nDrag the enclosure label and we move together."
+    },
+    {
+      "id": "try-connect-us",
+      "kind": "short",
+      "color": "pink",
+      "text": "Connect us\nPull my red pin to the blue pin."
+    },
+    {
+      "id": "try-backdrop",
+      "kind": "long",
+      "color": "white",
+      "text": "Big pictures go underneath\nUse the image button and choose the big backdrop option to lay a map, floor plan, or reference picture under a whole wall — like the Tang map on the first wall.\nThen pins, notes, yarn, and enclosures sit on top of it. The handle at its top-left moves it; the round handle at its corner resizes it."
+    },
+    {
+      "id": "loose-thought",
+      "kind": "short",
+      "color": "yellow",
+      "text": "A loose thought\nDrag me onto the wall."
+    },
+    {
+      "id": "loose-question",
+      "kind": "long",
+      "color": "blue",
+      "text": "A question to investigate\nWhat would you pin first: a place, a person, a date, or a contradiction?\nLong notes like this one fold down to their first line on the wall; tap the round button to open or fold them."
+    },
+    {
+      "id": "loose-photo",
+      "kind": "short",
+      "color": "white",
+      "text": "A photo goes here\nAdd one with the image button, crop it, and stick it up."
+    }
+  ],
+  "walls": [
+    {
+      "id": "tang-map-wall",
+      "name": "Tang map — start here",
+      "memo": "Starter board: Tang China around 660, with explanations beside the map. The pale western protectorates include brief and nominal suzerainty, not only direct rule. Map: “Map of the Tang Empire and its Protectorates circa 660 CE” via Wikimedia Commons, base map credited there to naturalearthdata.com, CC0 1.0.",
+      "backdrop": {
+        "builtinImage": "tang-660",
+        "x": 0,
+        "y": 220,
+        "w": 1050,
+        "h": 644,
+        "opacity": 1
+      },
+      "placements": [
+        {
+          "id": "p-start",
+          "noteId": "tang-start",
+          "x": 1090,
+          "y": 0,
+          "rot": -0.6,
+          "z": 20,
+          "folded": false
+        },
+        {
+          "id": "p-minute",
+          "noteId": "tang-minute",
+          "x": 1090,
+          "y": 288,
+          "rot": 0.5,
+          "z": 21,
+          "folded": false
+        },
+        {
+          "id": "p-read-map",
+          "noteId": "tang-read-map",
+          "x": 1090,
+          "y": 604,
+          "rot": -0.4,
+          "z": 22,
+          "folded": false
+        },
+        {
+          "id": "p-credit",
+          "noteId": "tang-credit",
+          "x": 1090,
+          "y": 978,
+          "rot": 0.4,
+          "z": 23,
+          "folded": false
+        },
+        {
+          "id": "p-sogdiana",
+          "noteId": "tang-sogdiana",
+          "x": 170,
+          "y": 25,
+          "rot": 1.1,
+          "z": 13,
+          "folded": false
+        },
+        {
+          "id": "p-kucha",
+          "noteId": "tang-kucha",
+          "x": 420,
+          "y": 25,
+          "rot": -0.8,
+          "z": 12,
+          "folded": false
+        },
+        {
+          "id": "p-dunhuang",
+          "noteId": "tang-dunhuang",
+          "x": 610,
+          "y": 25,
+          "rot": 1,
+          "z": 11,
+          "folded": false
+        },
+        {
+          "id": "p-changan",
+          "noteId": "tang-changan",
+          "x": 780,
+          "y": 25,
+          "rot": -1.2,
+          "z": 10,
+          "folded": false
+        },
+        {
+          "id": "p-andong",
+          "noteId": "tang-andong",
+          "x": 915,
+          "y": 25,
+          "rot": 0.8,
+          "z": 15,
+          "folded": false
+        },
+        {
+          "id": "p-far-west",
+          "noteId": "tang-far-west",
+          "x": 45,
+          "y": 895,
+          "rot": -1,
+          "z": 14,
+          "folded": false
+        },
+        {
+          "id": "p-annan",
+          "noteId": "tang-annan",
+          "x": 770,
+          "y": 895,
+          "rot": -0.7,
+          "z": 16,
+          "folded": false
+        }
+      ],
+      "pins": [
+        {
+          "id": "pin-changan",
+          "x": 848,
+          "y": 545
+        },
+        {
+          "id": "pin-dunhuang",
+          "x": 667,
+          "y": 513
+        },
+        {
+          "id": "pin-kucha",
+          "x": 530,
+          "y": 481
+        },
+        {
+          "id": "pin-kashgar",
+          "x": 452,
+          "y": 513
+        },
+        {
+          "id": "pin-samarkand",
+          "x": 284,
+          "y": 500
+        },
+        {
+          "id": "pin-bukhara",
+          "x": 247,
+          "y": 500
+        },
+        {
+          "id": "pin-kabul",
+          "x": 289,
+          "y": 558
+        },
+        {
+          "id": "pin-herat",
+          "x": 168,
+          "y": 542
+        },
+        {
+          "id": "pin-andong",
+          "x": 971,
+          "y": 497
+        },
+        {
+          "id": "pin-annan",
+          "x": 830,
+          "y": 697
+        }
+      ],
+      "yarns": [
+        {
+          "id": "y-changan",
+          "from": {
+            "type": "placement",
+            "id": "p-changan"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-changan"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-dunhuang",
+          "from": {
+            "type": "placement",
+            "id": "p-dunhuang"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-dunhuang"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-kucha",
+          "from": {
+            "type": "placement",
+            "id": "p-kucha"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-kucha"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-kashgar",
+          "from": {
+            "type": "placement",
+            "id": "p-kucha"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-kashgar"
+          },
+          "arrow": "none",
+          "tags": [
+            {
+              "id": "tag-four-garrisons",
+              "text": "Four Garrisons",
+              "body": "Kucha, Kashgar, Khotan, and Karashahr guarded the Tarim routes in this period; the set changed over time.",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "y-samarkand",
+          "from": {
+            "type": "placement",
+            "id": "p-sogdiana"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-samarkand"
+          },
+          "arrow": "none",
+          "tags": [
+            {
+              "id": "tag-local-rulers",
+              "text": "local rulers stayed",
+              "body": "",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "y-bukhara",
+          "from": {
+            "type": "placement",
+            "id": "p-sogdiana"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-bukhara"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-kabul",
+          "from": {
+            "type": "placement",
+            "id": "p-far-west"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-kabul"
+          },
+          "arrow": "none",
+          "tags": [
+            {
+              "id": "tag-claim-control",
+              "text": "claim ≠ control",
+              "body": "Tang titles and protectorates this far west rested on local rulers and a brief post-657 settlement. Treat the colour as suzerainty claimed, not administration from Chang'an.",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "y-herat",
+          "from": {
+            "type": "placement",
+            "id": "p-far-west"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-herat"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-andong",
+          "from": {
+            "type": "placement",
+            "id": "p-andong"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-andong"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-annan",
+          "from": {
+            "type": "placement",
+            "id": "p-annan"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-annan"
+          },
+          "arrow": "none",
+          "tags": []
+        },
+        {
+          "id": "y-route-west",
+          "from": {
+            "type": "pin",
+            "id": "pin-changan"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-dunhuang"
+          },
+          "arrow": "forward",
+          "tags": [
+            {
+              "id": "tag-westbound",
+              "text": "westbound routes",
+              "body": "",
+              "folded": true
+            }
+          ]
+        },
+        {
+          "id": "y-route-tarim",
+          "from": {
+            "type": "pin",
+            "id": "pin-dunhuang"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-kucha"
+          },
+          "arrow": "forward",
+          "tags": []
+        }
+      ],
+      "enclosures": [
+        {
+          "id": "enc-explanations",
+          "x": 1072,
+          "y": -18,
+          "w": 244,
+          "h": 1248,
+          "label": "Explanations — drag me"
+        }
+      ]
+    },
+    {
+      "id": "tang-practice-wall",
+      "name": "Try it yourself",
+      "memo": "A practice wall: drag the enclosure, pull yarn from a pin, and stick a loose note from the bank.",
+      "backdrop": null,
+      "placements": [
+        {
+          "id": "p-try-turn",
+          "noteId": "try-turn",
+          "x": 40,
+          "y": 40,
+          "rot": -0.8,
+          "z": 10,
+          "folded": false
+        },
+        {
+          "id": "p-try-bank",
+          "noteId": "try-bank",
+          "x": 300,
+          "y": 40,
+          "rot": 0.7,
+          "z": 11,
+          "folded": false
+        },
+        {
+          "id": "p-try-minute",
+          "noteId": "tang-minute",
+          "x": 560,
+          "y": 40,
+          "rot": -0.5,
+          "z": 12,
+          "folded": true
+        },
+        {
+          "id": "p-try-same",
+          "noteId": "try-same-note",
+          "x": 720,
+          "y": 40,
+          "rot": 1,
+          "z": 13,
+          "folded": false
+        },
+        {
+          "id": "p-try-drag",
+          "noteId": "try-drag-me",
+          "x": 70,
+          "y": 450,
+          "rot": -1.4,
+          "z": 14,
+          "folded": false
+        },
+        {
+          "id": "p-try-group",
+          "noteId": "try-group-us",
+          "x": 230,
+          "y": 450,
+          "rot": 1.2,
+          "z": 15,
+          "folded": false
+        },
+        {
+          "id": "p-try-connect",
+          "noteId": "try-connect-us",
+          "x": 70,
+          "y": 620,
+          "rot": 0.6,
+          "z": 16,
+          "folded": false
+        },
+        {
+          "id": "p-try-backdrop",
+          "noteId": "try-backdrop",
+          "x": 540,
+          "y": 330,
+          "rot": -0.6,
+          "z": 17,
+          "folded": false
+        }
+      ],
+      "pins": [
+        {
+          "id": "pin-try",
+          "x": 330,
+          "y": 670
+        }
+      ],
+      "yarns": [
+        {
+          "id": "y-try",
+          "from": {
+            "type": "placement",
+            "id": "p-try-connect"
+          },
+          "to": {
+            "type": "pin",
+            "id": "pin-try"
+          },
+          "arrow": "forward",
+          "tags": [
+            {
+              "id": "tag-yarn-tag",
+              "text": "yarn can carry a tag",
+              "body": "Tap the yarn itself to change its arrow or hang another tag on it.",
+              "folded": true
+            }
+          ]
+        }
+      ],
+      "enclosures": [
+        {
+          "id": "enc-practice",
+          "x": 40,
+          "y": 410,
+          "w": 430,
+          "h": 340,
+          "label": "Drag this label"
+        }
+      ]
+    }
+  ]
+}
