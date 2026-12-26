@@ -1,29 +1,31 @@
 # Contributing
 
-付箋と壁への関心ありがとうございます。
+[日本語版 CONTRIBUTING](CONTRIBUTING.ja.md)
 
-## まず知っておいてほしいこと
+Thanks for your interest in Post it board.
 
-- このプロジェクトは、作ったものを「使いたい人はどうぞ」と置いておくためのものです。収益化は目的ではありません。
-- 要望やバグ報告は読みますが、**実装や期限は約束しません。** 返信が遅いことも、採用しないこともあります。
-- 設計の核は「まず箱に放り込み、後から壁で関係を見つける」ことです。この順番を逆にする提案（最初から分類や構造を迫る方向）は、採用しにくいです。
+## Please know this first
 
-## バグ報告
+- This project exists to put something out there for anyone who wants to use it. Making money is not the goal.
+- Feature requests and bug reports will be read, but **implementation and deadlines are not promised.** Replies may be slow, and a suggestion may not be adopted.
+- The core of the design is “throw things into a box first, then discover the relationships on a wall.” Proposals that reverse that order — forcing classification or structure up front — are unlikely to be adopted.
 
-Issueテンプレートの「バグ報告」を使ってください。再現手順と、使っている端末・ブラウザがあると助かります。スクリーンショットも歓迎します（個人情報が写り込まないようご注意ください）。
+## Bug reports
 
-## 機能要望
+Please use the “Bug report” issue template. Steps to reproduce the problem, plus your device and browser, are a big help. Screenshots are welcome too; just make sure no personal information is visible in them.
 
-Issueテンプレートの「機能要望」を使ってください。「何ができると嬉しいか」と「どういう場面で使うか」を書いてもらえると判断しやすいです。
+## Feature requests
 
-## Pull Request
+Please use the “Feature request” issue template. It helps to describe both what you would like to be able to do and the situation in which you would use it.
 
-- 小さな修正（バグ修正、文言、表示崩れなど）は歓迎します。
-- 大きな仕様変更は、先にIssueで相談してください。いきなり大きなPRを送られても取り込めないことがあります。
-- 変更の理由と、動作確認の方法をPR本文に書いてください。
-- 個人情報（実名、メールアドレス、位置情報など）をコードやコミットに含めないでください。
+## Pull requests
 
-## 開発メモ
+- Small fixes — bug fixes, wording, layout breakage, and the like — are welcome.
+- For large specification changes, please discuss them in an issue first. A large pull request sent without discussion may not be merged.
+- Please explain the reason for the change and how you verified it in the pull request description.
+- Do not include personal information (real names, email addresses, location data, and so on) in code or commits.
 
-- 現在の本家実装はMuseのスペース版です。単体版・同期まわりの構成は変わる可能性があります。
-- 未検証の部分（実在の相手との同時編集、単体版の同期サーバーなど）はREADMEの「現在の状態」に正直に書く方針です。実装済みのように見せる変更はしないでください。
+## Development notes
+
+- The current main implementation is the Muse space version. The standalone version and the sync setup may change.
+- Unverified parts — simultaneous editing with a real second person, a sync server for the standalone version, and so on — are described honestly in the README’s “Current status” section. Please do not make changes that present them as already implemented.

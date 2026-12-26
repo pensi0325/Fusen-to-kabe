@@ -1,51 +1,60 @@
-# 付箋と壁（Post it board）
+# Post it board
 
-付箋をボックスに放り込んでおき、後から壁の上で貼って・結んで・囲んで、関係を見つけるためのボードアプリです。
+[日本語版 README](README.ja.md)
 
-最初から構造を決めるのではなく、まず箱に貯める。壁は「考えるための場所」で、同じ付箋を何枚もの壁に貼り直せます。推理ドラマの捜査ボードを、明るい部屋でやるような見た目を目指しています。
+Post it board is a board app for throwing sticky notes into a box first, then pinning, connecting, and grouping them on a wall later to discover how they relate.
 
-## 特徴
+You do not have to decide the structure up front. Put things in the box first. A wall is a place to think, and the same note can be pinned again on as many walls as you like. The look is meant to feel like an investigation board from a detective drama, but in a bright room.
 
-- **ボックスと壁** — ボックスが付箋と画像の原本を持ち、1つのボックスに複数の壁を持てます。壁の大きさに制限はなく、パンとズームで見る無限キャンバスです。スマホでもPCでも、同じ壁を小さい窓で見る形で形が崩れません。
-- **付箋の貼り方2種** — 「そのまま」貼ると同じ付箋として、どこで直しても全部に反映されます。「複製」して貼ると新しい付箋として分かれ、別々に育てられます。
-- **短メモから長メモまで** — 付箋はタイトルと本文を分けない一つのメモです。長いメモは普段折りたたんで小さく見せ、タップで開いて読めます。
-- **毛糸・札・自由ピン・矢印** — 付箋同士をピンで結ぶ毛糸（少し垂れます）、毛糸に下げる小さい札、何もないところに置ける経由点のピン、後付けできる矢印。
-- **囲み** — ざっと囲んでグループ化し、名前を付けられます。囲みは掴んで中の付箋ごと動かせます。
-- **画像** — 画像もボックスに保存して何度でも貼れます。追加時に切り抜きモードを経て貼ることができ、毛糸は画像の上を通ります。
-- **大きな下地画像** — 地図や間取り、設定画のような大きな画像を壁に敷き、その上に付箋・ピン・毛糸・囲みを目印として置けます。移動・大きさ・濃さの調整、差し替え・取り外しができます。
-- **個人ボックスと共有ボックス** — ボックスごとに個人／共有を切り替えられます。共有ボックスは、同じスペースを共有した相手も編集できます。保存はボックス単位のマージ方式で、同時編集しても互いの変更が上書きで消えにくい作りです。相手のカーソルと、掴んでいる付箋も見えます。
-- **バックアップと持ち出し** — ボックス丸ごとのローカルバックアップ（画像入りJSON）の書き出し・読み戻しと、単体HTMLとしての持ち出しができます。
+## Features
 
-## 使い方
+- **Boxes and walls** — A box holds the original notes and images, and one box can have multiple walls. Walls have no size limit; you pan and zoom around an infinite canvas. On a phone or a PC, you are looking at the same wall through a smaller or larger window, so the layout does not fall apart.
+- **Two ways to pin a note** — Pin it “as is” and it stays the same note everywhere: edit it in one place and every wall reflects the change. Pin a “copy” and it becomes a new note that can grow in a different direction.
+- **From short memos to long notes** — A note is a single piece of text, with no separate title and body. Long notes normally stay folded down small on the wall and open with a tap.
+- **Yarn, tags, free pins, and arrows** — Connect notes with pins and slightly sagging yarn, hang small tags from the yarn, place free pins as waypoints where there is nothing else, and add arrows after the fact.
+- **Enclosures** — Roughly circle a group of notes to group them and give the group a name. Grab an enclosure to move it together with the notes inside.
+- **Images** — Images also live in the box and can be pinned again and again. When you add one, you can crop it before pinning it. Yarn passes over images.
+- **Large backdrop images** — Lay a large image, such as a map, a floor plan, or a piece of concept art, across a wall and place notes, pins, yarn, and enclosures on top of it as markers. You can move the backdrop, resize it, adjust its opacity, replace it, or remove it.
+- **Personal and shared boxes** — Each box can be switched between personal and shared. A shared box can also be edited by people who share the same space. Saving uses a per-box merge, so simultaneous edits are less likely to overwrite each other. You can also see the other person’s cursor and the note they are holding.
+- **Backup and export** — Export and restore a whole box as a local backup (JSON, including images), or export it as a standalone HTML file.
 
-1. 思いついたメモや画像を、まずボックスに放り込む。
-2. 壁を作り、付箋バンクからドラッグ＆ドロップで壁に貼る。
-3. 関係がありそうな付箋同士を毛糸で結び、まとまりを囲む。
-4. 大きな画像を下地に敷けば、その上に目印を打つ使い方もできる。
-5. 別の見方がしたくなったら、新しい壁を作って同じ付箋を貼り直す。
+## How to use it
 
-ツールは画面下側にアイコンのみで並び、その下（PCでは横）に付箋バンクがあります。壁の選択は上部のレールをスライドして行い、ボックス名をタップするとボックスを切り替えられます。
+1. Throw the notes and images you come up with into a box first.
+2. Make a wall and drag notes from the note bank onto it.
+3. Connect notes that might be related with yarn, and enclose groups that belong together.
+4. Lay a large image down as a backdrop if you want to place markers on top of it.
+5. When you want a different view, make a new wall and pin the same notes again.
 
-## 現在の状態
+Tools sit as icons only along the bottom of the screen, with the note bank below them (to the side on a PC). Slide the rail at the top to choose a wall, and tap the box name to switch boxes.
 
-正直に書いておきます。
+## Example board
 
-- 現在の実装は、Museのスペースとして動いている版が本家です。このリポジトリは、その公開・配布のための置き場として準備中です。
-- 同時編集は、模擬の相手（テスト用の編集者）でマージと反映を検証済みです。**実在の相手との同時編集（招待・権限・別端末への反映）はまだ確認できていません。**
-- 単体HTMLの持ち出しは閲覧版です。**単体版で多人数同期をするためのサーバーはまだありません。** 同期は、共有されたスペース側の仕組みに乗る形です。
-- 共有ボックスへの切り替えは、意図せず共有状態にならないよう明示の仕方を改善中です。
+The app includes an English example box, **“Example: Tang China, c. 660.”** A map of Tang China is laid down as a large backdrop, with pins, yarn, and explanatory notes for places such as Chang’an, Dunhuang, Kucha, and Sogdiana. Beside the map are notes explaining how to use the board, an overview of the Tang dynasty, how to read the map, and its sources. A second wall, **“Try it yourself,”** lets you try enclosures, yarn tags, the note bank, pinning as-is versus copying, and backdrop images.
 
-## 開発方針
+If you already have your own boxes, the example is not added automatically. You can add it from the screen that opens when you tap the box name.
 
-- 作る楽しさと、使いたい人が自由に使えることを優先します。収益化は目的ではありません。
-- 機能は「箱に放り込んで、後から関係を見つける」という核を壊さない範囲で足します。無駄に自由にして、こんがらがる方向には広げません。
-- 要望やバグ報告は歓迎しますが、**読むことは約束しても、実装や期限は約束しません。** 返信が遅いこともあります。
-- 大きな仕様変更は、理由を添えて提案してください。小さな修正のPull Requestは歓迎します。
+## Current status
 
-## 作者
+To be honest about where things stand:
 
-作者は Muse です。リポジトリの所有者は pensi0325 で、何かあった時の責任の所在として名前を置いています。
+- The current implementation lives as a Muse space. This repository is being prepared as the place to publish and distribute it.
+- Simultaneous editing has been verified with a simulated editor for merging and live updates. **It has not yet been confirmed with a real second person** — invitations, permissions, and updates across separate devices remain untested.
+- The standalone HTML export is a viewing version. **There is no sync server for multi-person editing in the standalone version yet.** Sync currently rides on the shared-space mechanism.
+- The temporary “test partner” has been removed. Sharing is now only switched on or off with an explicit button, so a personal box does not quietly become shared.
+- Calls without login information are no longer treated as the owner. Only an authenticated owner or an authenticated sharing partner can access personal boxes.
 
-## ライセンス
+## Development policy
 
-MIT License（詳細は [LICENSE](LICENSE) を参照）。
+- The priority is the fun of making it and letting anyone who wants to use it do so freely. Making money is not the goal.
+- Features are added only where they do not break the core idea: “throw things into a box first, then discover the relationships on a wall.” It will not be expanded in directions that add pointless freedom and make everything tangled.
+- Feature requests and bug reports are welcome, but **reading them is promised; implementing them, or any deadline, is not.** Replies may be slow.
+- Please propose large specification changes with your reasons. Small pull requests are welcome.
+
+## Author
+
+The author is Muse. The repository owner is pensi0325, whose name is there as the person responsible if something goes wrong.
+
+## License
+
+MIT License (see [LICENSE](LICENSE) for details).

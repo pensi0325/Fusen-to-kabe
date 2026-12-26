@@ -1,35 +1,35 @@
 ---
-name: バグ報告
-about: 動かない・表示が崩れる・保存されないなどの報告
+name: Bug report
+about: Report something that does not work, looks broken, or does not save
 title: "[Bug] "
 labels: bug
 ---
 
-## 何が起きましたか
+## What happened?
 
-<!-- 起きたことを短く -->
+<!-- Briefly describe what happened -->
 
-## 再現手順
+## Steps to reproduce
 
 1.
 2.
 3.
 
-## 期待した動き
+## Expected behavior
 
-<!-- 本来どうなるはずだったか -->
+<!-- What should have happened instead -->
 
-## 環境
+## Environment
 
-- 端末（例: iPhone / Windows PC / Androidタブレット）:
-- ブラウザ:
-- 個人ボックス / 共有ボックスのどちらか:
-- 同時編集していたかどうか:
+- Device (e.g. iPhone / Windows PC / Android tablet):
+- Browser:
+- Personal box or shared box:
+- Were you editing simultaneously with someone else?
 
-## スクリーンショット
+## Screenshots
 
-<!-- あれば。個人情報が写り込まないようご注意ください -->
+<!-- If you have any. Please make sure no personal information is visible -->
 
-## その他
+## Anything else
 
-<!-- 気づいたことがあれば -->
+<!-- Anything else you noticed -->

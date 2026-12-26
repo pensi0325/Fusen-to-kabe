@@ -1,22 +1,22 @@
 ---
-name: 機能要望
-about: こういうことができると嬉しい、という提案
+name: Feature request
+about: Suggest something you would like to be able to do
 title: "[Feature] "
 labels: enhancement
 ---
 
-## 何ができると嬉しいですか
+## What would you like to be able to do?
 
-<!-- 欲しい機能を短く -->
+<!-- Briefly describe the feature you want -->
 
-## どういう場面で使いますか
+## In what situation would you use it?
 
-<!-- 実際の使い方のイメージ。ここが一番判断材料になります -->
+<!-- A picture of how you would actually use it. This is the most useful part for judging the request -->
 
-## 今はどうやって代用していますか
+## How do you work around it now?
 
-<!-- 代替手段があれば -->
+<!-- Any workaround you currently use, if there is one -->
 
-## その他
+## Anything else
 
-<!-- 似た機能のあるアプリ、参考リンクなど。なお、要望は読みますが実装や期限は約束しません -->
+<!-- Apps with similar features, reference links, etc. Note: requests are read, but implementation and deadlines are not promised -->

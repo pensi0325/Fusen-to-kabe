@@ -1,17 +1,17 @@
-## 変更内容
+## What changed
 
-<!-- 何を変えたか -->
+<!-- What you changed -->
 
-## 理由
+## Why
 
-<!-- なぜこの変更が必要か。関連Issueがあれば #番号 -->
+<!-- Why this change is needed. Link the related issue with #number if there is one -->
 
-## 動作確認
+## How I verified it
 
-<!-- どう確認したか。端末・ブラウザ、試した操作 -->
+<!-- How you checked it: device, browser, and the operations you tried -->
 
-## チェック
+## Checklist
 
-- [ ] 個人情報（実名・メールアドレス・位置情報など）を含んでいない
-- [ ] 未実装・未検証のものを実装済みのように書いていない
-- [ ] 「箱に放り込んで、後から関係を見つける」という核を壊していない
+- [ ] No personal information (real names, email addresses, location data, etc.) is included
+- [ ] Nothing unimplemented or unverified is described as already implemented
+- [ ] The core idea — “throw things into a box first, then discover the relationships on a wall” — is not broken
