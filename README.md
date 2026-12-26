@@ -11,12 +11,14 @@ You do not have to decide the structure up front. Put things in the box first. A
 - **Boxes and walls** — A box holds the original notes and images, and one box can have multiple walls. Walls have no size limit; you pan and zoom around an infinite canvas. On a phone or a PC, you are looking at the same wall through a smaller or larger window, so the layout does not fall apart.
 - **Two ways to pin a note** — Pin it “as is” and it stays the same note everywhere: edit it in one place and every wall reflects the change. Pin a “copy” and it becomes a new note that can grow in a different direction.
 - **From short memos to long notes** — A note is a single piece of text, with no separate title and body. Long notes normally stay folded down small on the wall and open with a tap.
-- **Yarn, tags, free pins, and arrows** — Connect notes with pins and slightly sagging yarn, hang small tags from the yarn, place free pins as waypoints where there is nothing else, and add arrows after the fact.
-- **Enclosures** — Roughly circle a group of notes to group them and give the group a name. Grab an enclosure to move it together with the notes inside.
+- **Yarn, tags, free pins, and arrows** — Connect notes with pins and slightly sagging yarn, hang small tags from the yarn, place free pins as waypoints where there is nothing else, and add arrows after the fact. Tags can be dragged along the yarn so they do not hide behind notes, carry a folded explanation that can be added or edited later, and switch between vertical and horizontal writing. A note’s pin can sit on its top, bottom, left, or right edge.
+- **Enclosures** — Roughly circle a group of notes to group them and give the group a name. Grab the label to move it together with the notes inside, or pull a corner handle to resize the frame without moving its contents.
 - **Images** — Images also live in the box and can be pinned again and again. When you add one, you can crop it before pinning it. Yarn passes over images.
-- **Large backdrop images** — Lay a large image, such as a map, a floor plan, or a piece of concept art, across a wall and place notes, pins, yarn, and enclosures on top of it as markers. You can move the backdrop, resize it, adjust its opacity, replace it, or remove it.
+- **Large backdrop images** — Lay large images, such as maps, floor plans, or pieces of concept art, across a wall — several at once if you like — and place notes, pins, yarn, and enclosures on top of them as markers. You can move each backdrop, resize it, adjust its opacity down to 0%, replace it, or remove it.
 - **Personal and shared boxes** — Each box can be switched between personal and shared. A shared box can also be edited by people who share the same space. Saving uses a per-box merge, so simultaneous edits are less likely to overwrite each other. You can also see the other person’s cursor and the note they are holding.
-- **Backup and export** — Export and restore a whole box as a local backup (JSON, including images), or export it as a standalone HTML file.
+- **View mode first** — The board opens in view mode, so looking around never moves anything by accident. One tap on “Edit” at the end of the bottom menu switches to editing, and one tap switches back.
+- **Undo and redo** — Every edit, from moving a note to deleting a wall, can be undone and redone one step at a time.
+- **Backup** — Export and restore all visible boxes as a local backup (JSON, including images).
 
 ## How to use it
 
@@ -26,11 +28,11 @@ You do not have to decide the structure up front. Put things in the box first. A
 4. Lay a large image down as a backdrop if you want to place markers on top of it.
 5. When you want a different view, make a new wall and pin the same notes again.
 
-Tools sit as icons only along the bottom of the screen, with the note bank below them (to the side on a PC). Slide the rail at the top to choose a wall, and tap the box name to switch boxes.
+Tools sit as icons only along the bottom of the screen, with the note bank below them (to the side on a PC). Slide the rail at the top or tap a wall name to choose a wall, and tap the box name to switch boxes. Tapping the current wall name briefly shows that wall’s memo.
 
 ## Example board
 
-The app includes an English example box, **“Example: Tang China, c. 660.”** A map of Tang China is laid down as a large backdrop, with pins, yarn, and explanatory notes for places such as Chang’an, Dunhuang, Kucha, and Sogdiana. Beside the map are notes explaining how to use the board, an overview of the Tang dynasty, how to read the map, and its sources. A second wall, **“Try it yourself,”** lets you try enclosures, yarn tags, the note bank, pinning as-is versus copying, and backdrop images.
+The app includes an English example box, **“Example: Tang China, c. 660.”** A map of Tang China is laid down as a large backdrop, with pins, yarn, and explanatory notes for places such as Chang’an, Dunhuang, Kucha, and Sogdiana. Below the map are notes explaining how to use the board, an overview of the Tang dynasty, how to read the map, and its sources. A second wall, **“Try it yourself,”** lets you try enclosures, yarn tags, the note bank, pinning as-is versus copying, and backdrop images.
 
 If you already have your own boxes, the example is not added automatically. You can add it from the screen that opens when you tap the box name.
 
@@ -44,7 +46,7 @@ To be honest about where things stand:
 
 - The current implementation lives as a Muse space. This repository is being prepared as the place to publish and distribute it. The English and Japanese example boards, reference images, and bundled sample JSON are included here; the standalone app code is not included yet.
 - Simultaneous editing has been verified with a simulated editor for merging and live updates. **It has not yet been confirmed with a real second person** — invitations, permissions, and updates across separate devices remain untested.
-- The standalone HTML export is a viewing version. **There is no sync server for multi-person editing in the standalone version yet.** Sync currently rides on the shared-space mechanism.
+- **There is no sync server for multi-person editing in a standalone version yet.** Sync currently rides on the shared-space mechanism.
 - The temporary “test partner” has been removed. Sharing is now only switched on or off with an explicit button, so a personal box does not quietly become shared.
 - Calls without login information are no longer treated as the owner. Only an authenticated owner or an authenticated sharing partner can access personal boxes.
 

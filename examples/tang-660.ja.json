@@ -1,5 +1,5 @@
 {
-  "id": "example-tang-660-ja",
+  "id": "b83r5bezmy4hf0di",
   "name": "見本：唐、660年ごろ",
   "notes": [
     {
@@ -135,164 +135,161 @@
       "name": "唐の地図 — まずはここ",
       "memo": "見本ボード：660年ごろの唐。薄い色の西方の都護府には、短期間・名目だけの宗主権も含まれる。地図：「Map of the Tang Empire and its Protectorates circa 660 CE」Wikimedia Commons、基図クレジットは naturalearthdata.com、CC0 1.0。",
       "backdrop": {
-        "builtinImage": "tang-660",
         "x": 0,
         "y": 220,
         "w": 1050,
         "h": 644,
-        "opacity": 1
+        "opacity": 1,
+        "imageKey": "img/281d09be-f8b3-4eac-9af6-09b88ad3f251"
       },
       "placements": [
         {
           "id": "ja-p-start",
           "noteId": "ja-tang-start",
-          "x": 1090,
-          "y": 0,
+          "x": 11.85091488848414,
+          "y": 928.983911046895,
           "rot": -0.6,
-          "z": 20,
+          "z": 52,
           "folded": false
         },
         {
           "id": "ja-p-minute",
           "noteId": "ja-tang-minute",
-          "x": 1090,
-          "y": 258,
+          "x": 233.82391112461752,
+          "y": 931.455767916331,
           "rot": 0.5,
-          "z": 21,
+          "z": 53,
           "folded": false
         },
         {
           "id": "ja-p-read-map",
           "noteId": "ja-tang-read-map",
-          "x": 1090,
-          "y": 496,
+          "x": 457.69233791626385,
+          "y": 930.3066663672104,
           "rot": -0.4,
-          "z": 22,
+          "z": 54,
           "folded": false
         },
         {
           "id": "ja-p-credit",
           "noteId": "ja-tang-credit",
-          "x": 1090,
-          "y": 814,
+          "x": 795.4321375746273,
+          "y": 923.9416698410307,
           "rot": 0.4,
-          "z": 23,
-          "folded": false
-        },
-        {
-          "id": "ja-p-sogdiana",
-          "noteId": "ja-tang-sogdiana",
-          "x": 170,
-          "y": 25,
-          "rot": 1.1,
-          "z": 13,
-          "folded": false
-        },
-        {
-          "id": "ja-p-kucha",
-          "noteId": "ja-tang-kucha",
-          "x": 420,
-          "y": 25,
-          "rot": -0.8,
-          "z": 12,
-          "folded": false
-        },
-        {
-          "id": "ja-p-dunhuang",
-          "noteId": "ja-tang-dunhuang",
-          "x": 610,
-          "y": 25,
-          "rot": 1,
-          "z": 11,
+          "z": 55,
           "folded": false
         },
         {
           "id": "ja-p-changan",
           "noteId": "ja-tang-changan",
-          "x": 780,
-          "y": 25,
+          "x": 769.6545574268115,
+          "y": 685.4649570377688,
           "rot": -1.2,
-          "z": 10,
+          "z": 46,
+          "folded": false
+        },
+        {
+          "id": "ja-p-dunhuang",
+          "noteId": "ja-tang-dunhuang",
+          "x": 464.17837531676525,
+          "y": 621.8399687017566,
+          "rot": 1,
+          "z": 38,
+          "folded": false
+        },
+        {
+          "id": "ja-p-kucha",
+          "noteId": "ja-tang-kucha",
+          "x": 294.8724469193425,
+          "y": 582.4278852070023,
+          "rot": -0.8,
+          "z": 57,
+          "folded": false
+        },
+        {
+          "id": "ja-p-sogdiana",
+          "noteId": "ja-tang-sogdiana",
+          "x": 25.025115414869234,
+          "y": 317.3982945087795,
+          "rot": 1.1,
+          "z": 25,
+          "folded": false,
+          "pinSide": "right"
+        },
+        {
+          "id": "ja-p-far-west",
+          "noteId": "ja-tang-far-west",
+          "x": 25.048101796606403,
+          "y": 638.1832590229848,
+          "rot": -1,
+          "z": 27,
           "folded": false
         },
         {
           "id": "ja-p-andong",
           "noteId": "ja-tang-andong",
-          "x": 915,
-          "y": 25,
+          "x": 847.0455829058942,
+          "y": 222.76403416040807,
           "rot": 0.8,
-          "z": 15,
-          "folded": false
-        },
-        {
-          "id": "ja-p-far-west",
-          "noteId": "ja-tang-far-west",
-          "x": 45,
-          "y": 895,
-          "rot": -1,
-          "z": 14,
-          "folded": false
+          "z": 47,
+          "folded": false,
+          "pinSide": "bottom"
         },
         {
           "id": "ja-p-annan",
           "noteId": "ja-tang-annan",
-          "x": 770,
-          "y": 895,
+          "x": 596.3236847988783,
+          "y": 740.5920376641095,
           "rot": -0.7,
-          "z": 16,
+          "z": 45,
           "folded": false
         }
       ],
       "pins": [
         {
           "id": "ja-pin-changan",
-          "x": 848,
-          "y": 545
+          "x": 720.9304678556277,
+          "y": 535.1387281040953
         },
         {
           "id": "ja-pin-dunhuang",
-          "x": 667,
-          "y": 513
+          "x": 549.2094475805142,
+          "y": 475.0863876185122
         },
         {
           "id": "ja-pin-kucha",
-          "x": 530,
-          "y": 481
-        },
-        {
-          "id": "ja-pin-kashgar",
-          "x": 452,
-          "y": 513
+          "x": 413.0734903771296,
+          "y": 479.027745620819
         },
         {
           "id": "ja-pin-samarkand",
-          "x": 284,
-          "y": 500
+          "x": 246.95216269886578,
+          "y": 474.7077264578795
         },
         {
           "id": "ja-pin-bukhara",
-          "x": 247,
-          "y": 500
+          "x": 210.48650650609372,
+          "y": 471.14543440969356
         },
         {
           "id": "ja-pin-kabul",
-          "x": 289,
-          "y": 558
+          "x": 266.73567469883756,
+          "y": 537.160591518112
         },
         {
           "id": "ja-pin-herat",
-          "x": 168,
-          "y": 542
+          "x": 186.34580404815782,
+          "y": 534.1629574939909
         },
         {
           "id": "ja-pin-andong",
-          "x": 971,
-          "y": 497
+          "x": 915.1884078825607,
+          "y": 530.4869552704636
         },
         {
           "id": "ja-pin-annan",
-          "x": 830,
-          "y": 697
+          "x": 653.8279764482742,
+          "y": 673.708025732344
         }
       ],
       "yarns": [
@@ -333,25 +330,15 @@
             "id": "ja-pin-kucha"
           },
           "arrow": "none",
-          "tags": []
-        },
-        {
-          "id": "ja-y-kashgar",
-          "from": {
-            "type": "placement",
-            "id": "ja-p-kucha"
-          },
-          "to": {
-            "type": "pin",
-            "id": "ja-pin-kashgar"
-          },
-          "arrow": "none",
           "tags": [
             {
-              "id": "ja-tag-four-garrisons",
+              "id": "nksi8x1kmy4fopy5",
               "text": "四鎮（しちん）",
               "body": "クチャ・カシュガル・ホータン・カラシャールがこの時期タリムの道を守った。組み合わせは時代で変わる。",
-              "folded": true
+              "folded": true,
+              "orientation": "horizontal",
+              "dx": -29,
+              "dy": -16
             }
           ]
         },
@@ -371,7 +358,9 @@
               "id": "ja-tag-local-rulers",
               "text": "現地の統治者はそのまま",
               "body": "",
-              "folded": true
+              "folded": true,
+              "dx": -133,
+              "dy": 11
             }
           ]
         },
@@ -404,7 +393,9 @@
               "id": "ja-tag-claim-control",
               "text": "主張 ≠ 統治",
               "body": "この遠西の唐の称号や都護府は、現地の統治者と657年以降の短い取り決めに支えられていた。色は長安からの統治ではなく、主張された宗主権として読む。",
-              "folded": true
+              "folded": true,
+              "dx": 3,
+              "dy": 25
             }
           ]
         },
@@ -484,10 +475,10 @@
       "enclosures": [
         {
           "id": "ja-enc-explanations",
-          "x": 1072,
-          "y": -18,
-          "w": 244,
-          "h": 1146,
+          "x": -9.524703740348059,
+          "y": 891.4810626173521,
+          "w": 699.825271954591,
+          "h": 349.07034041263887,
           "label": "解説 — ドラッグして"
         }
       ]
@@ -574,8 +565,8 @@
       "pins": [
         {
           "id": "ja-pin-try",
-          "x": 330,
-          "y": 670
+          "x": 326.50793650793656,
+          "y": 642.7619047619047
         }
       ],
       "yarns": [
