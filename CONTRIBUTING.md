@@ -2,7 +2,7 @@
 
 [日本語版 CONTRIBUTING](CONTRIBUTING.ja.md)
 
-Thanks for your interest in Post it board.
+Thanks for your interest in Fusen to Kabe.
 
 ## Please know this first
 

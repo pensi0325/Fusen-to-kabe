@@ -1,8 +1,8 @@
-# Post it board
+# Fusen to Kabe
 
 [日本語版 README](README.ja.md)
 
-Post it board is a board app for throwing sticky notes into a box first, then pinning, connecting, and grouping them on a wall later to discover how they relate.
+Fusen to Kabe (付箋と壁, “sticky notes and walls”) is a board app for throwing sticky notes into a box first, then pinning, connecting, and grouping them on a wall later to discover how they relate.
 
 You do not have to decide the structure up front. Put things in the box first. A wall is a place to think, and the same note can be pinned again on as many walls as you like. The look is meant to feel like an investigation board from a detective drama, but in a bright room.
 
