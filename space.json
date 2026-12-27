@@ -1,0 +1,8 @@
+{
+  "description": "A sticky-note board app where notes saved in a box can be placed on unlimited walls, connected with yarn and pins, grouped by enclosures, over several big backdrop images, with images and JSON backup export/import. It opens in a view-only mode with one-tap entry to editing. Boxes are personal by default; a box marked shared can be edited simultaneously by everyone the space is shared with, with live cursors.",
+  "entry": "client/dist/index.html",
+  "name": "付箋と壁",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "fu-jian-tobi"
+}

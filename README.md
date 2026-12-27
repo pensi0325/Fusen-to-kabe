@@ -44,8 +44,8 @@ The example box is also bundled in this repository as [examples/tang-660.en.json
 
 To be honest about where things stand:
 
-- The current implementation lives as a Muse space. This repository is being prepared as the place to publish and distribute it. The English and Japanese example boards, reference images, and bundled sample JSON are included here; the standalone app code is not included yet.
-- Simultaneous editing has been verified with a simulated editor for merging and live updates. **It has not yet been confirmed with a real second person** — invitations, permissions, and updates across separate devices remain untested.
+- The app code is included in this repository (`client/`, `server/`, `drizzle/`, `tests/`). It currently runs as a Muse space; there is no standalone installer yet. The Tang map image used by the example board lives at `client/src/assets/tang-empire-c660.jpg` (CC0, via Wikimedia Commons).
+- Simultaneous editing has been verified with a simulated editor and across the author's own PC and phone. **It has not yet been confirmed with a real second person** — invitations and permissions with another account remain untested.
 - **There is no sync server for multi-person editing in a standalone version yet.** Sync currently rides on the shared-space mechanism.
 - The temporary “test partner” has been removed. Sharing is now only switched on or off with an explicit button, so a personal box does not quietly become shared.
 - Calls without login information are no longer treated as the owner. Only an authenticated owner or an authenticated sharing partner can access personal boxes.
