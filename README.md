@@ -50,6 +50,8 @@ To be honest about where things stand:
 - The temporary “test partner” has been removed. Sharing is now only switched on or off with an explicit button, so a personal box does not quietly become shared.
 - Calls without login information are no longer treated as the owner. Only an authenticated owner or an authenticated sharing partner can access personal boxes.
 
+- **Building:** the code depends on `@hatch/space-sdk`, which is not public, so it cannot be built as-is outside the Muse space runtime yet. The source is published for reading, reference, and future porting.
+
 ## Development policy
 
 - The priority is the fun of making it and letting anyone who wants to use it do so freely. Making money is not the goal.

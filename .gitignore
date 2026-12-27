@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.db
+*.sqlite
+*.sqlite3
+*-backup*.json
+backup*.json
+.env
+.env.*
