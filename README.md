@@ -6,6 +6,8 @@ Fusen to Kabe (付箋と壁, “sticky notes and walls”) is a board app for th
 
 You do not have to decide the structure up front. Put things in the box first. A wall is a place to think, and the same note can be pinned again on as many walls as you like. The look is meant to feel like an investigation board from a detective drama, but in a bright room.
 
+> **Web version:** A browser version that saves to your own Google Drive is being prepared in [pensi0325/Fusen-to-Kabe-Web](https://github.com/pensi0325/Fusen-to-Kabe-Web) (https://pensi0325.github.io/Fusen-to-Kabe-Web/). This repository holds the original Muse space version.
+
 ## Features
 
 - **Boxes and walls** — A box holds the original notes and images, and one box can have multiple walls. Walls have no size limit; you pan and zoom around an infinite canvas. On a phone or a PC, you are looking at the same wall through a smaller or larger window, so the layout does not fall apart.
